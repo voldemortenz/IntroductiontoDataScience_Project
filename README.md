@@ -14,9 +14,9 @@ The goals of this project were to perform a descriptive analysis of the dataset 
 
 File healthcare-dataset-stroke-data.csv is the dataset file which has 5110 rows (ie patients) and 13 health and various different indicators, for example age, sex, bmi, work type.
 
-File xxx is the main analysis code which features the statistical analysis and the use of different machine learning algorithms.
+File Code_H7.ipynb is the main analysis code which features the statistical analysis and the use of different machine learning algorithms.
 
-File xxx is the poster which gives a short synopsis on the project.
+File H7.pdf is the poster which gives a short synopsis on the project.
 
 The main analysis code is commented and the analysis can be reproduced according to the contents in this file.
 
